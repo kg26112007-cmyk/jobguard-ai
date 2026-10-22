@@ -1,0 +1,14 @@
+# Virtual environment (large, can be rebuilt from requirements.txt)
+venv/
+
+# Secrets: NEVER commit these
+.streamlit/secrets.toml
+.env
+*.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Logs
+*.log
